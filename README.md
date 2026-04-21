@@ -10,7 +10,7 @@ Aplicación de Java para gestionar clientes y reservas de un restaurante.
 - Java
 - Maven
 - Lombok
-- 
+  
 ---
 
 ## Metodos
